@@ -1,0 +1,3 @@
+__version__ = "1.0.0"
+__app_name__ = "RepoRadar"
+__description__ = "AI-powered GitHub repository analyzer"
